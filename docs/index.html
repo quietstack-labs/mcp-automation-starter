@@ -42,8 +42,6 @@ ul.check li{padding:6px 0 6px 28px;position:relative}
 ul.check li:before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:700}
 .addr{font-family:ui-monospace,Consolas,monospace;font-size:13px;word-break:break-all;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:8px}
 footer{padding:32px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-.cyber-bar{background:#111827;color:#f9fafb;text-align:center;padding:8px 12px;font-size:13px;border-bottom:1px solid var(--line)}
-.cyber-bar code{background:#1f2937;color:#34d399;padding:2px 6px;border-radius:4px;font-weight:700}
 .kit-preview{margin:18px 0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .kit-preview summary{cursor:pointer;font-weight:600;color:var(--text)}
 .kit-preview ul{margin:10px 0 12px 18px;padding:0;color:var(--muted);font-size:14px}
@@ -66,10 +64,9 @@ html[lang=ko] [data-ko]{display:revert}
 <script defer src="buy-filter.js"></script>
 <script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564" data-before-send="buyIntentFilter"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MCP Automation Starter Kit","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Node.js)","url":"https://quietstack-labs.github.io/mcp-automation-starter/"}</script>
-<style id="qs-promo-css">/* ended promo, retired kit */#cyber40-bar,.cyber-bar,.promo-bar,.cyber-strip{display:none!important}</style>
+<style id="qs-promo-css">/* ended promo, retired kit */.cyber-bar,.promo-bar,.cyber-strip{display:none!important}</style>
 </head>
 <body>
-<div class="cyber-bar"><strong>Cyber Week:</strong> 40% OFF Starter Kit through Dec 2 with code <code>CYBER40</code> — <s>$49</s> <strong>$29.40</strong> (auto-applied).</div>
 <div class="wrap">
 <header>
   <div class="logo">⚡ MCP Automation Starter</div>
@@ -114,34 +111,6 @@ claude mcp add automation -- node "$PWD/src/server.js"</pre>
   <p data-ko>그다음 이렇게 요청하세요: <em>“이 리드 40개를 분류하고, hot 리드에 보낼 메일 초안과 CSV를 만들어 줘.”</em></p>
 </section>
 
-<section id="starter-kit">
-  <div class="kit-card">
-    <h2 data-en>Packaged Starter Kit (Instant ZIP Download)</h2><h2 data-ko>패키지 스타터 킷 (즉시 ZIP 다운로드)</h2>
-    <div class="price"><s>$49</s> $29.40 <small>USD · <span data-en>40% OFF with CYBER40 (thru Dec 2)</span><span data-ko>CYBER40 40% 할인 (12/2까지)</span></small></div>
-    <p class="lead" style="font-size:16px" data-en>Production-ready MIT source, 7 automated unit &amp; stdio tests, commercial client-work license, plus optional Commercial + Custom Setup Guide tier ($149 → $89.40 with CYBER40).</p>
-    <p class="lead" style="font-size:16px" data-ko>실전 MIT 소스, 7개 단위·stdio 자동 테스트, 클라이언트 납품 가능 라이선스 포함. 맞춤 세팅 가이드 티어($149 → $89.40) 선택 가능.</p>
-    <details class="kit-preview" open data-umami-event="kit-preview">
-      <summary><span data-en>Inspect inside mcp-automation-starter-v1.0.zip (7 verified files + real tool call preview)</span><span data-ko>mcp-automation-starter-v1.0.zip 내부 파일 &amp; 실제 툴 호출 미리보기</span></summary>
-      <ul>
-        <li><code>src/server.js</code> &amp; <code>src/tools.js</code> — zero-dependency stdio MCP server (<code>score_lead</code>, <code>triage_leads</code>, <code>draft_outreach</code>, <code>to_csv</code>)</li>
-        <li><code>test/tools.test.js</code> &amp; <code>test/smoke.test.js</code> — 7 automated <code>node --test</code> unit &amp; real-process stdio checks</li>
-        <li><code>README.md</code>, <code>LICENSE</code> (MIT), <code>package.json</code> (+ <code>CUSTOM_SETUP_GUIDE.md</code> in Commercial tier)</li>
-      </ul>
-      <pre>{
-  "mcpServers": {
-    "b2b-automation": { "command": "node", "args": ["./src/server.js"] }
-  }
-}
-// score_lead({ email: "ops@acme.io", companySize: 45, message: "Need urgent quote for Q1" })
-// =&gt; { score: 86, tier: "hot", reasons: ["corporate_domain", "mid_market_size", "buying_intent"] }</pre>
-    </details>
-    <div class="cta" style="margin-top:14px">
-      <span class="qs-retired" style="display:inline-block;margin:4px 0;font-size:.95em;opacity:.85">This paid kit is no longer sold. <a href="https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter" style="color:inherit;text-decoration:underline">MCP Support & Quote Starter Kit ($49) &rarr;</a></span>
-      <a class="btn s" href="https://x.com/intent/tweet?text=Zero-dependency%20Node.js%20MCP%20server%20for%20B2B%20lead%20scoring%20%26%20EN%2FKO%20outreach%20drafts%20%E2%80%94%2040%25%20OFF%20Cyber%20Week%20%40QuietStackLab&amp;url=https%3A%2F%2Fquietstack-labs.github.io%2Fmcp-automation-starter%2F" target="_blank" rel="noopener" data-umami-event="share-x">Share on X ↗</a>
-    </div>
-  </div>
-</section>
-
 <section>
   <div class="offer">
     <h2 data-en>2-Week Custom MCP Pilot</h2><h2 data-ko>2주 맞춤 MCP 파일럿</h2>
@@ -178,6 +147,6 @@ claude mcp add automation -- node "$PWD/src/server.js"</pre>
 function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').className=l==='en'?'on':'';document.getElementById('b-ko').className=l==='ko'?'on':'';try{localStorage.setItem('lang',l)}catch(e){}}
 (function(){var l;try{l=localStorage.getItem('lang')}catch(e){}if(!l&&/^ko/i.test(navigator.language||''))l='ko';if(l)setLang(l)})();
 </script>
-<p style="text-align:center;margin:1.5em auto;max-width:640px;font:14px/1.5 system-ui,sans-serif">💼 Cyber Week (40% OFF · CYBER40): <span class="qs-retired" style="display:inline-block;margin:4px 0;font-size:.95em;opacity:.85">This paid kit is no longer sold. <a href="https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter" style="color:inherit;text-decoration:underline">MCP Support & Quote Starter Kit ($49) &rarr;</a></span> · <a href="https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40" data-umami-event="gumroad-click">MCP Support &amp; Quote Starter ($29.40)</a> · <a href="https://quietstack-labs.github.io/">All QuietStack Kits</a></p>
+<p style="text-align:center;margin:1.5em auto;max-width:640px;font:14px/1.5 system-ui,sans-serif">💼 This paid kit is no longer sold. <a href="https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter" data-umami-event="gumroad-click">MCP Support &amp; Quote Starter Kit ($49)</a> · <a href="https://quietstack-labs.github.io/">All QuietStack Kits</a></p>
 </body>
 </html>
