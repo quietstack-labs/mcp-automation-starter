@@ -26,8 +26,8 @@ Claude Code: `claude mcp add automation -- node /ABSOLUTE/PATH/src/server.js`
 
 Then ask: *"Triage these 40 leads, draft Korean outreach for the hot ones, and give me a CSV."*
 
-## Extend for a client (typical 2-week engagement)
-Add an object to `TOOLS` in `src/tools.js` with `name`, `description`, `inputSchema`, `run`. Common client add-ons: Gmail/Slack send, Google Sheets write, CRM sync, invoice OCR, Notion/Jira ticket creation.
+## Extend it
+Add an object to `TOOLS` in `src/tools.js` with `name`, `description`, `inputSchema`, `run`. Common add-ons: Gmail/Slack send, Google Sheets write, CRM sync, invoice OCR, Notion/Jira ticket creation.
 
 ## License
-MIT for buyers. See `OFFER.md` for done-for-you service.
+MIT. Free to use, fork and modify.
